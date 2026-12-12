@@ -1,6 +1,6 @@
 # Module 03: Functions
 
-Part of the Python milestone in the PW Skills Data Science with Generative AI course (Recorded). On the PW Skills platform, this is Module 04.
+Part of the Python milestone in the PW Skills Data Science with Generative AI course (Recorded).
 
 ## Topics covered
 1. Introduction to Functions

@@ -1,1 +1,1 @@
-Colab notebooks for Data Structures.
+Colab notebooks for Functions.
